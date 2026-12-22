@@ -1576,3 +1576,35 @@ p:last-child {
     scroll-behavior: auto !important;
   }
 }
+/* Color scheme matched to the Allswell logo (images/logo.png): deep forest green, teal blue, warm orange, cream. Overrides the :root palette above. */
+:root {
+    --primary: #1E3D2B;
+    --primary-dark: #132A1E;
+    --primary-light: #2E7A9E;
+    --secondary: #E67E22;
+    --secondary-dark: #C25E0E;
+    --secondary-light: #F49A3B;
+    --accent: #F5EEDD;
+    --background: #FDF8EC;
+    --light: #F5EEDD;
+    --text: #1C2B23;
+    --text-light: #55665B;
+    --border: #DCD2B8;
+    --gray-900: #1C2B23;
+    --gray-800: #24382C;
+    --gray-700: #3A4F43;
+    --gray-600: #55665B;
+    --gray-500: #6B7A70;
+}
+
+.logo-img {
+    height: 52px;
+    width: auto;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.about-image img {
+    object-fit: contain;
+    background: var(--accent);
+}
