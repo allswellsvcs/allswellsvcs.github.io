@@ -1623,24 +1623,24 @@ p:last-child {
     display: block;
 }
 /* Trust badges: single centered flex row in the hero */
-.hero-trust {
+.hero .trust-badges {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.6rem;
     margin-top: 2rem;
 }
-.hero-trust .trust-badge {
+.hero .trust-badges .trust-badge {
     flex: 0 1 auto;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.6rem 0.85rem;
+    padding: 0.55rem 0.8rem;
 }
-.hero-trust .trust-badge-text {
-    font-size: 0.78rem;
+.hero .trust-badges .trust-badge-text {
+    font-size: 0.75rem;
     white-space: nowrap;
 }
 /* Header emblem (images/logo-emblem.png): a little larger than the old 52px header logo */
@@ -1658,5 +1658,19 @@ p:last-child {
         transform: none;
         width: min(300px, 80vw);
         margin: 2.5rem auto 0;
+    }
+}
+
+/* Hero trust badges on mobile: keep a centered wrapping row, not a full-width column */
+@media (max-width: 768px) {
+    .hero .trust-badges {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.6rem;
+    }
+    .hero .trust-badges .trust-badge {
+        flex: 0 1 auto;
+        width: auto;
     }
 }
